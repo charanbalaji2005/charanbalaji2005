@@ -52,7 +52,7 @@
 
 | Achievement | Details |
 | --- | --- |
-| **Best Beginner Award — CodeSpark 2026** | National-level hackathon |
+| **Best Beginner Award — CodeSprint 2026 By Elite Coders And GSSOC** | National-level hackathon |
 | **2nd Place — CCC Digital India Pvt. Ltd. Internship 2026** | Internship project competition (team) |
 | **8th Rank among 90 Interns** | CCC Digital India internship program |
 | **Individual Merit Certificate** | Recognized for individual performance during the internship |
